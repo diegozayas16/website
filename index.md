@@ -4,4 +4,4 @@ For now here is a picture of when I was in Korea
 
 
 My goals:
-[my goals] (goals.md)
+[my goals](goals.md).
